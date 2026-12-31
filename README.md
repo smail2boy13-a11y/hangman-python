@@ -26,7 +26,7 @@ sudo apt install python3-tk
 ## How to Run
 
 ```bash
-git clone https://github.com/smile2boy13/hangman-python.git
+git clone https://github.com/smail2boy13-a11y/hangman-python.git
 cd hangman-python
 python hangman_gui.py
 ```
@@ -72,7 +72,7 @@ sudo apt install python3-tk
 ## التشغيل
 
 ```bash
-git clone https://github.com/smile2boy13/hangman-python.git
+git clone https://github.com/smail2boy13-a11y/hangman-python.git
 cd hangman-python
 python hangman_gui.py
 ```
